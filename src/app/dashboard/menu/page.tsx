@@ -1,8 +1,10 @@
+'use client'
 import { Setting2 } from "iconsax-reactjs";
 import { Calendar } from "iconsax-reactjs";
 import { TimerStart } from "iconsax-reactjs";
 import { SaveAdd } from "iconsax-reactjs";
 import Link from "next/link";
+
 
 export default function Menu() {
     return (
@@ -20,7 +22,7 @@ export default function Menu() {
                 transition-all duration-300 ease-out
                 focus-within:ring-2 focus-within:ring-black focus-within:ring-offset-2
                 hover:ring-2 hover:ring-black hover:ring-offset-2
-                cursor-pointer outline-none">
+                cursor-pointer outline-none" >
                 <Calendar size={48} variant='Bulk' className="mr-4"/> Tasks
       </div>
         
