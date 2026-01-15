@@ -10,7 +10,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  --font-lexend: var(--font-lexend)
+  --font-lexend: var(--font-lexend);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -27,6 +27,6 @@ body {
 }
 
 .auth-input {
-  @apply rounded-2xl pl-4 py-3 w-[30vw] border-2 border-[#5F33E1]
+  @apply rounded-2xl pl-4 py-3 w-[calc(17vw+15rem)] border-2 border-[#5F33E1]
            font-lexend focus:outline-2 focus:outline-[#5F33E1];
 }

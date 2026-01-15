@@ -1,12 +1,10 @@
 import { Lexend_Deca } from "next/font/google";
-
-import './globals.css';
+import "./globals.css";
 
 const Lexend = Lexend_Deca({
   variable: "--font-lexend",
   subsets: ["latin"],
 });
-
 
 export default function RootLayout({
   children,
@@ -15,11 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${Lexend.className}  antialiased`}
-      >
-        {children}
-      </body>
+      <body className={`${Lexend.className} antialiased`}>{children}</body>
     </html>
   );
 }
